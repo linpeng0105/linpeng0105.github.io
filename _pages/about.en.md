@@ -247,6 +247,10 @@ redirect_from:
   <h2>🔥 Recent News</h2>
   <ul class="profile-timeline">
     <li>
+      <time datetime="2026-12-01">2026 · Dec 01</time>
+      <span>One first-author paper accepted by AAAI</span>
+    </li>
+    <li>
       <time datetime="2026-08-24">2026 · Aug 24</time>
       <span>Teaching assistant at ACP Summer School 2026, hosted by my alma mater Jilin University</span>
     </li>

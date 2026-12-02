@@ -247,6 +247,10 @@ redirect_from:
   <h2>🔥 最新动态</h2>
   <ul class="profile-timeline">
     <li>
+      <time datetime="2026-12-01">2026 · 12 · 01</time>
+      <span>第一作者论文被 AAAI 国际会议接收</span>
+    </li>
+    <li>
       <time datetime="2026-08-24">2026 · 08 · 24</time>
       <span>回到母校吉林大学，担任 ACP Summer School 2026 助教</span>
     </li>
